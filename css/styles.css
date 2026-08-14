@@ -495,9 +495,10 @@ h1, h2, h3, h4 {
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
   padding: 22px 4px 6px;
+  align-items: stretch;
 }
 
 .service-card {
@@ -860,6 +861,7 @@ h1, h2, h3, h4 {
   .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
   .footer__top { grid-template-columns: 1fr 1fr; }
   .contact { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 860px) {

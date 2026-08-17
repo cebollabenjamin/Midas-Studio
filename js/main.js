@@ -2,8 +2,8 @@
 // MIDAS STUDIO — main.js
 // =====================================================================
 // EDITABLE CONSTANTS ---------------------------------------------------
-// El sistema de reserva propio (booking.js) maneja los botones
-// [data-booking-link] — ya no se usa un link externo de AgendaPro aquí.
+// Los botones "Reservar hora"/"Agendar servicio" enlazan directo a
+// AgendaPro (href en el HTML) — no requieren JS.
 
 // Número de WhatsApp del local (formato internacional, sin espacios ni "+").
 const WHATSAPP_NUMBER = "56966131993";

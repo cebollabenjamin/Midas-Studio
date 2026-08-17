@@ -1,6 +1,6 @@
 # Midas Studio — sitio web
 
-Landing page + sistema de reserva propio (Supabase) para Midas Studio, barbería en Lo Barnechea, Santiago.
+Landing page para Midas Studio, barbería en Lo Barnechea, Santiago. Las reservas se hacen en AgendaPro (link externo); el sitio no procesa reservas propias.
 
 ## Despliegue
 
@@ -15,17 +15,15 @@ git commit -m "Describe tu cambio"
 git push
 ```
 
-- **No hay variables de entorno que configurar en Vercel.** La URL y la llave pública de Supabase (`js/supabase-config.js`) son seguras de exponer en el frontend por diseño — la protección real la da Row Level Security en la base de datos, no el secreto de esa llave. Los secretos reales (credenciales de Google Calendar, futuro WhatsApp) viven aparte, como *Supabase Edge Function secrets* del proyecto `midas-studio` en Supabase — Vercel no participa en eso.
+- **No hay variables de entorno que configurar en Vercel** — el sitio es HTML/CSS/JS puro, sin backend propio.
+- **Reservas:** todos los botones "Reservar hora"/"Agendar servicio" apuntan directo a `https://midasstudiospa.site.agendapro.com/cl/sucursal/135473`.
 - **Importante:** no confundir con el proyecto Vercel `car-dealer-motors`, que es de otro sitio en la misma cuenta y no tiene relación con este.
 
 ## Estructura
 
 ```
 index.html
-css/styles.css       — estilos base del sitio
-css/booking.css      — modal de reserva
-js/main.js           — nav, scroll, WhatsApp flotante, acordeón de servicios
-js/booking.js        — flujo completo de reserva (Supabase)
-js/supabase-config.js
-assets/images/       — logo, hero, galería
+css/styles.css       — estilos del sitio
+js/main.js            — nav, scroll, WhatsApp flotante, acordeón de servicios
+assets/images/        — logo, hero, galería, equipo
 ```
